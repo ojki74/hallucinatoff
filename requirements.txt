@@ -1,0 +1,6 @@
+# HALLUCINATIOFF dependencies
+# Solo dependencias estándar de Python 3.8+
+# No requiere numpy, pytorch, ni transformers
+#
+# Para tests opcionales:
+# pytest>=7.0
